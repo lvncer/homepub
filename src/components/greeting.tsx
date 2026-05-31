@@ -106,7 +106,7 @@ export default function Greeting() {
 
   return (
     <div className="pointer-events-none fixed top-0 right-0 left-0 z-20 flex justify-center pt-10 px-4">
-      <p className="rounded-2xl bg-black/30 px-6 py-3 text-center text-lg font-medium text-white backdrop-blur-sm">
+      <p className="rounded-2xl px-6 py-3 text-center text-lg font-medium text-gray-700 backdrop-blur-sm">
         <TypeWriter key={message} text={message} speedMs={35} />
       </p>
     </div>
