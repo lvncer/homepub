@@ -17,6 +17,7 @@
       "postcss.config.mjs",
       "biome.json",
       ".husky/pre-commit",
+      "README.md",
       "documents/*.md",
       "src/**/*.css",
       "src/**/*.ts",
