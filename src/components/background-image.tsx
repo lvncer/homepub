@@ -125,8 +125,8 @@ export default function BackgroundImage({ children }: Props) {
   }, [close]);
 
   return (
-    <div className="relative min-h-screen bg-neutral-950">
-      <div className="absolute inset-0 z-0 p-10">
+    <div className="relative min-h-screen bg-gray-100">
+      <div className="absolute inset-0 z-0 p-32">
         {/* biome-ignore lint/performance/noImgElement: blob URLs from IndexedDB are not compatible with next/image */}
         <img
           src={backgroundUrl}
