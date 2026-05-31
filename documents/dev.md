@@ -1,6 +1,6 @@
-# Desktop App (Electron) の使い方
+# Electron の使い方
 
-このプロジェクトは **Next.js のUIをElectronで包んだデスクトップアプリ**です。
+このプロジェクトは Next.js の UI を Electron で包んだデスクトップアプリです。
 
 ## まず結論：サーバー起動は必要？
 
@@ -12,8 +12,7 @@
 ### 開発中（dev）
 
 Next devサーバを起動します（自動）。
-`npm run dev:electron` が `next dev` を起動してからElectronを立ち上げます。
-この挙動は `electron/main.ts` に実装されています。
+`dev:electron` は `concurrently` で `next dev` と Electron を並行起動し、`wait-on` でサーバーが立ち上がるのを待ってから Electron を起動します（`package.json` のスクリプト定義を参照）。
 
 ## 開発（Electronで起動）
 
@@ -24,7 +23,7 @@ bun install
 bun run dev:electron
 ```
 
-- `dev:electron` は内部で `next dev` を起動して、`http://localhost:3000` をElectronで表示します。
+- `dev:electron` は `concurrently` で `next dev` と Electron を並行起動し、`wait-on` で `http://localhost:3000` が立ち上がるのを待ってから Electron を起動します。
 - URLを変えたい場合は `NEXT_DEV_URL` を使います。
 
 ```bash

@@ -46,7 +46,7 @@
     }
   },
   "lint-staged": {
-    "*": "biome format --write"
+    "*": "biome format --write --no-errors-on-unmatched"
   },
   "dependencies": {
     "lucide-react": "^0.563.0",
